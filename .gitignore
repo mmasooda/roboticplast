@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# ROS 2 / colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+*.bag
+*.bag.active
+*.db3
+
+# C++
+*.o
+*.so
+*.a
+build/
+cmake-build-*/
+
+# Models (track via git-lfs or external registry)
+models/*.gguf
+models/*.onnx
+models/*.engine
+models/*.plan
+models/*.trt
+models/weights/
+models/checkpoints/
+
+# Calibration results (runtime-generated)
+calibration/runtime/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+*.pem
+*.key
+*_rsa
+*_ed25519
+secrets/
+.sudo_pw
+acdc.txt
+
+# Logs + coverage
+*.log
+logs/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Docker
+docker/volumes/
+vendor/libs-src/
+
+# Vendored local-only build outputs / binaries
+vendor/**/.git
+vendor/**/build/
+vendor/**/*.so
+vendor/**/*.dll
+vendor/**/*.dylib
+vendor/**/*.exe
+
+# Large models - recursive
+models/**/*.gguf
+models/**/*.onnx
+models/**/*.engine
+models/**/*.trt
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.plan
+models/**/.cache/

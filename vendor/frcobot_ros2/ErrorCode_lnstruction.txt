@@ -1,0 +1,117 @@
+error_code_list.md                                                                                    2024-05-30
+
+
+
+   error
+                 description
+   code
+
+   -1001         Command or state feedback TCP socket created failed,please restart porgram
+
+   -1002         Failed connect to robot controller,please check ethernet connection and ip address
+
+   -1011         Kinematic comuptation error, please check input data
+
+   -1012         The frame is not completed, please check communication status
+
+   -1021         Command name is not correct, please check the command name
+
+   -1022         Illegal command parameters, please check the parameter
+
+   -1023         Illegal command fromat, please check the format
+
+   -1031         Illegal JNTPoint command parameters, please check the parameters
+
+                 Illegal JNTPoint command point index parameter, tha maximum index is the current JNTPoint
+   -1032
+                 volume +1
+
+   -1033         Illegal element exists in parameters, please check parameter format
+
+   -1041         Illegal CARTPoint command parameters, please check the parameters
+
+                 Illegal CARTPoint command point index parameter, tha maximum index is the current
+   -1042
+                 CARTPoint volume +1
+
+   -1043         Illegal element exists in parameters, please check parameter format
+
+   -1051         Invalid point index in GET(JNT) command, please check the index number
+
+   -1052         Invalid point index in GET(CART) command, please check the index number
+
+   -1053         Invalid GET command parameter, it must be 'JNT,num'or 'CART,num',please check parameters
+
+   -1054         Illegal command fromat, please check the format
+
+                 Illegal MoveJ command point index parameter, tha maximum index is the current JNTPoint
+   -1061
+                 volume
+
+   -1062         MoveJ command forward kinematic computation error, please check JNTPoint value
+
+                 Illegal MoveJ command point index parameter, tha maximum index is the current CARTPoint
+   -1063
+                 volume
+
+   -1064         MoveJ command inverse kinematic computation error, please check CARTPoint value
+
+   -1065         Illegal MoveJ command parameter,please check parameter fomart
+
+                 Illegal MoveL command point index parameter, tha maximum index is the current JNTPoint
+   -1071
+                 volume
+
+   -1072         MoveL command forward kinematic computation error, please check JNTPoint value
+
+                 Illegal MoveL command point index parameter, tha maximum index is the current CARTPoint
+   -1073
+                 volume
+
+                                                       1/2
+error_code_list.md                                                                                  2024-05-30
+
+
+   error
+                 description
+   code
+
+   -1074         MoveL command inverse kinematic computation error, please check CARTPoint value
+
+   -1075         Illegal MoveL command parameter,please check parameter fomart
+
+                 Illegal MoveC command point index parameter, tha maximum index is the current JNTPoint
+   -1081
+                 volume
+
+   -1082         MoveC command forward kinematic computation error, please check JNTPoint value
+
+                 Illegal MoveC command point index parameter, tha maximum index is the current CARTPoint
+   -1083
+                 volume
+
+   -1084         MoveC command inverse kinematic computation error, please check CARTPoint value
+
+   -1085         Illegal MoveC command parameter,please check parameter fomart
+
+                 Illegal SplinePTP command point index parameter, tha maximum index is the current JNTPoint
+   -1091
+                 volume
+
+   -1092         SplinePTP command forward kinematic computation error, please check JNTPoint value
+
+   -1093         Illegal SplinePTP command parameter,please check parameter fomart
+
+                 Illegal NewSplinePoint command point index parameter, tha maximum index is the current
+   -1101
+                 CARTPoint volume
+
+   -1102         NewSplinePoint command inverse kinematic computation error, please check CARTPoint value
+
+   -1103         Illegal NewSplinePoint command parameter,please check parameter fomart
+
+
+
+
+                                                      2/2
+

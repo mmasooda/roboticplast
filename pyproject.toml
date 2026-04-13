@@ -1,0 +1,53 @@
+[project]
+name = "fr5-vlm-cobot"
+version = "0.0.1"
+description = "Natural-language controlled Fairino FR5 cobot (lab teleop + spray plastering) on Jetson Orin Nano"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["services", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",    # pycodestyle / pyflakes
+    "I",              # isort
+    "B",              # bugbear
+    "UP",             # pyupgrade
+    "SIM",            # simplify
+    "RUF",            # ruff
+    "PL",             # pylint
+    "N",              # naming
+    "S",              # bandit security
+    "A",              # builtins shadowing
+    "C4",             # comprehensions
+    "T20",            # no print in prod
+]
+ignore = ["PLR0913", "S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "PLR2004", "T20"]
+"scripts/**" = ["T20"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+ignore_missing_imports = true
+files = ["services", "scripts"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra --strict-markers --strict-config --cov=services --cov-report=term-missing"
+testpaths = ["tests"]
+markers = [
+    "unit: pure unit tests, no hardware, no network",
+    "integration: ROS 2 + mocked hardware",
+    "hil: real FR5 + camera required",
+]
